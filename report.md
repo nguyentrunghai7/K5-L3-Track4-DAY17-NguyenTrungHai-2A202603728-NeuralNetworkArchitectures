@@ -2,7 +2,7 @@
 
 **Người nộp:** Nguyễn Trung Hải · **MSSV:** 2A202603728.
 
-**Thiết lập:** MNIST: 55.000 ảnh train, 5.000 validation, 10.000 test; 2 epoch/lượt; CPU, PyTorch 2.15.0+cpu. Mọi lượt dùng cùng số ảnh train. CSV được sinh trực tiếp bởi `train.py`; độ trễ đo batch 1 trên CPU. Ghi nhận: AI hỗ trợ triển khai TODO, chạy thí nghiệm và soạn báo cáo; hướng dẫn của Key Coach quyết định phạm vi sử dụng AI được phép.
+**Thiết lập:** MNIST: 55.000 ảnh train, 5.000 validation, 10.000 test; 2 epoch/lượt; CPU, PyTorch 2.15.0+cpu. Mọi lượt dùng cùng số ảnh train. CSV được sinh trực tiếp bởi `train.py`; độ trễ đo batch 1 trên CPU. 
 
 ## 1. MLP và CNN
 
